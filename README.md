@@ -18,7 +18,7 @@ An Android Auto app for controlling [Music Assistant](https://music-assistant.io
 
 ## Setup
 1. Build with `gradlew assembleDebug` (JDK 17+) and install the APK on your phone.
-2. Open MA Remote on the phone and enter your Home Assistant address and a long-lived access token (Profile → Security). Add your external https address as the fallback if you use a wireless Android Auto adapter. The Music Assistant config entry ID is needed for favourites (Settings → Devices & services → Music Assistant, in the URL).
+2. Open MA Remote on the phone and enter your Home Assistant address and a long-lived access token (Profile → Security). If you use a wireless Android Auto adapter, add your external https address as the fallback, because the phone's Wi-Fi may join the adapter. With wired Android Auto the phone stays on home Wi-Fi and the home address is enough. The Music Assistant config entry ID is needed for favourites (Settings → Devices & services → Music Assistant, in the URL).
 3. Tap **Save and test** — it lists the speakers it finds.
 4. Android Auto → Settings → tap Version 10 times → ⋮ Developer settings → turn on **Unknown sources**.
 
