@@ -13,3 +13,7 @@ An Android Auto app for controlling [Music Assistant](https://music-assistant.io
 4. Android Auto → Settings → tap Version 10 times → ⋮ Developer settings → turn on **Unknown sources**.
 
 The token is stored only on the phone.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
