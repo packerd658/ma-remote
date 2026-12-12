@@ -10,7 +10,7 @@ public final class MaCarAppService extends CarAppService {
     @NonNull
     @Override
     public HostValidator createHostValidator() {
-        return HostValidator.ALLOW_ALL_HOSTS_VALIDATOR;   // sideloaded personal app
+        return HostValidator.ALLOW_ALL_HOSTS_VALIDATOR;   // personal app
     }
 
     @NonNull

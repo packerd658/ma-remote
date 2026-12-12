@@ -64,13 +64,14 @@ public final class SettingsActivity extends Activity {
         col.addView(result);
 
         col.addView(label("\nSetup", 17, true));
-        col.addView(label("1. Android Auto → Settings → tap Version 10 times → ⋮ Developer settings → turn on "
-                + "\"Unknown sources\".\n"
+        col.addView(label("1. Install MA Remote from Google Play. Android Auto hides copies installed from an APK, "
+                + "even with \"Unknown sources\" on.\n"
                 + "2. Android Auto → Settings → Customize launcher → tick MA Remote.\n"
                 + "3. In the car, open MA Remote: tap a speaker for play/pause, skip, volume and "
                 + "\"Play everywhere\"; the ★ button opens your favourites.", 14, false));
 
         ScrollView sv = new ScrollView(this);
+        sv.setFitsSystemWindows(true);   // Android 15+ draws under the title bar and keyboard otherwise
         sv.addView(col);
         setContentView(sv);
     }
